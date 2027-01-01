@@ -55,7 +55,7 @@ The global data transformation, ELT, and data preparation software market is est
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted descending by GitHub Stars_Count.*
+*Sorted descending by GitHub_Stars_Count.*
 
 - **[pandas](https://github.com/pandas-dev/pandas)** [![GitHub_Stars](https://img.shields.io/github/stars/pandas-dev/pandas?style=social&color=white)](https://github.com/pandas-dev/pandas/stargazers)  
   Ubiquitous Python data analysis and manipulation library for tabular transformations, group-by aggregations, and time-series resampling.

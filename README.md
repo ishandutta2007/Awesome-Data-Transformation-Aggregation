@@ -55,72 +55,72 @@ The global data transformation, ELT, and data preparation software market is est
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count.*
+*Sorted descending by GitHub Stars_Count.*
 
-- **[pandas](https://github.com/pandas-dev/pandas)** [![GitHub stars](https://img.shields.io/github/stars/pandas-dev/pandas?style=social&color=white)](https://github.com/pandas-dev/pandas/stargazers)  
+- **[pandas](https://github.com/pandas-dev/pandas)** [![GitHub_Stars](https://img.shields.io/github/stars/pandas-dev/pandas?style=social&color=white)](https://github.com/pandas-dev/pandas/stargazers)  
   Ubiquitous Python data analysis and manipulation library for tabular transformations, group-by aggregations, and time-series resampling.
 
-- **[Apache Spark](https://github.com/apache/spark)** [![GitHub stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers)  
+- **[Apache Spark](https://github.com/apache/spark)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers)  
   Unified open-source multi-language analytics engine for large-scale distributed batch and streaming data transformations, complex joins, and window aggregations.
 
-- **[Polars](https://github.com/pola-rs/polars)** [![GitHub stars](https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white)](https://github.com/pola-rs/polars/stargazers)  
+- **[Polars](https://github.com/pola-rs/polars)** [![GitHub_Stars](https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white)](https://github.com/pola-rs/polars/stargazers)  
   Blazing-fast open-source DataFrame library written in Rust featuring lazy evaluation, query optimization, and multi-threaded out-of-core aggregations.
 
-- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   High-performance in-process open-source analytical SQL database ideal for fast local transformations, Parquet aggregations, and lightweight Python/R data pipelines.
 
-- **[Apache Flink](https://github.com/apache/flink)** [![GitHub stars](https://img.shields.io/github/stars/apache/flink?style=social&color=white)](https://github.com/apache/flink/stargazers)  
+- **[Apache Flink](https://github.com/apache/flink)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/flink?style=social&color=white)](https://github.com/apache/flink/stargazers)  
   Stateful open-source stream processing framework engineered for low-latency, exactly-once continuous aggregations, event-time windowing, and streaming ETL.
 
-- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   High-performance open-source observability data pipeline written in Rust featuring Vector Remap Language (VRL) for parsing, filtering, and aggregating logs and metrics.
 
-- **[Logstash](https://github.com/elastic/logstash)** [![GitHub stars](https://img.shields.io/github/stars/elastic/logstash?style=social&color=white)](https://github.com/elastic/logstash/stargazers)  
+- **[Logstash](https://github.com/elastic/logstash)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/logstash?style=social&color=white)](https://github.com/elastic/logstash/stargazers)  
   Open-source server-side data processing pipeline that ingests events from multiple sources simultaneously, transforms/enriches fields, and ships them to downstream stores.
 
-- **[OpenRefine](https://github.com/openrefine/openrefine)** [![GitHub stars](https://img.shields.io/github/stars/openrefine/openrefine?style=social&color=white)](https://github.com/openrefine/openrefine/stargazers)  
+- **[OpenRefine](https://github.com/openrefine/openrefine)** [![GitHub_Stars](https://img.shields.io/github/stars/openrefine/openrefine?style=social&color=white)](https://github.com/openrefine/openrefine/stargazers)  
   Powerful open-source interactive desktop web app for cleaning messy datasets, clustering inconsistent text values, and transforming formats via GREL expressions.
 
-- **[dbt Core](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+- **[dbt Core](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
   Industry-standard open-source command-line tool enabling analytics engineers to transform, test, and document data directly inside cloud data warehouses using modular SQL and Jinja.
 
-- **[Benthos / Redpanda Connect](https://github.com/redpanda-data/connect)** [![GitHub stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
+- **[Benthos / Redpanda Connect](https://github.com/redpanda-data/connect)** [![GitHub_Stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
   Declarative, stateless open-source stream processor supporting Bloblang mapping transformations, window batching, and enrichments across dozens of connectors.
 
-- **[Apache Beam](https://github.com/apache/beam)** [![GitHub stars](https://img.shields.io/github/stars/apache/beam?style=social&color=white)](https://github.com/apache/beam/stargazers)  
+- **[Apache Beam](https://github.com/apache/beam)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/beam?style=social&color=white)](https://github.com/apache/beam/stargazers)  
   Unified open-source programming model for defining portable batch and streaming data transformation pipelines executable across Flink, Spark, and Dataflow.
 
-- **[Materialize](https://github.com/MaterializeInc/materialize)** [![GitHub stars](https://img.shields.io/github/stars/MaterializeInc/materialize?style=social&color=white)](https://github.com/MaterializeInc/materialize/stargazers)  
+- **[Materialize](https://github.com/MaterializeInc/materialize)** [![GitHub_Stars](https://img.shields.io/github/stars/MaterializeInc/materialize?style=social&color=white)](https://github.com/MaterializeInc/materialize/stargazers)  
   Streaming SQL database powered by Timely and Differential Dataflow that incrementally maintains complex multi-way joins and aggregations in real time.
 
-- **[RisingWave](https://github.com/risingwavelabs/risingwave)** [![GitHub stars](https://img.shields.io/github/stars/risingwavelabs/risingwave?style=social&color=white)](https://github.com/risingwavelabs/risingwave/stargazers)  
+- **[RisingWave](https://github.com/risingwavelabs/risingwave)** [![GitHub_Stars](https://img.shields.io/github/stars/risingwavelabs/risingwave?style=social&color=white)](https://github.com/risingwavelabs/risingwave/stargazers)  
   PostgreSQL-compatible open-source distributed streaming database engineered to compute and continuously update materialized views over live event streams.
 
-- **[Apache DataFusion](https://github.com/apache/datafusion)** [![GitHub stars](https://img.shields.io/github/stars/apache/datafusion?style=social&color=white)](https://github.com/apache/datafusion/stargazers)  
+- **[Apache DataFusion](https://github.com/apache/datafusion)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/datafusion?style=social&color=white)](https://github.com/apache/datafusion/stargazers)  
   Extensible, Rust-native query execution engine and custom SQL/DataFrame transformation framework built on Apache Arrow.
 
-- **[Ibis](https://github.com/ibis-project/ibis)** [![GitHub stars](https://img.shields.io/github/stars/ibis-project/ibis?style=social&color=white)](https://github.com/ibis-project/ibis/stargazers)  
+- **[Ibis](https://github.com/ibis-project/ibis)** [![GitHub_Stars](https://img.shields.io/github/stars/ibis-project/ibis?style=social&color=white)](https://github.com/ibis-project/ibis/stargazers)  
   Portable open-source Python DataFrame API that compiles expressive Python transformations into native SQL across 20+ backends including DuckDB, BigQuery, Snowflake, and Spark.
 
-- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
+- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
   Easy-to-use, powerful open-source data routing, transformation, and system mediation engine with a web-based visual flow designer and data provenance tracking.
 
-- **[dlt (data load tool)](https://github.com/dlt-hub/dlt)** [![GitHub stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
+- **[dlt (data load tool)](https://github.com/dlt-hub/dlt)** [![GitHub_Stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
   Python-native open-source library for schema inference, JSON normalization, and lightweight pre-load data transformations.
 
-- **[SQLMesh](https://github.com/TobikoData/sqlmesh)** [![GitHub stars](https://img.shields.io/github/stars/TobikoData/sqlmesh?style=social&color=white)](https://github.com/TobikoData/sqlmesh/stargazers)  
+- **[SQLMesh](https://github.com/TobikoData/sqlmesh)** [![GitHub_Stars](https://img.shields.io/github/stars/TobikoData/sqlmesh?style=social&color=white)](https://github.com/TobikoData/sqlmesh/stargazers)  
   Next-generation open-source data transformation framework featuring virtual data environments, column-level lineage, state-aware incremental builds, and native dbt compatibility.
 
-- **[Hamilton](https://github.com/DAGWorks-Inc/hamilton)** [![GitHub stars](https://img.shields.io/github/stars/DAGWorks-Inc/hamilton?style=social&color=white)](https://github.com/DAGWorks-Inc/hamilton/stargazers)  
+- **[Hamilton](https://github.com/DAGWorks-Inc/hamilton)** [![GitHub_Stars](https://img.shields.io/github/stars/DAGWorks-Inc/hamilton?style=social&color=white)](https://github.com/DAGWorks-Inc/hamilton/stargazers)  
   Lightweight open-source Python micro-framework for structuring complex feature engineering and data aggregation workflows as self-documenting, testable DAGs.
 
-- **[SDF (Semantic Data Fabric)](https://github.com/sdf-labs/sdf)** [![GitHub stars](https://img.shields.io/github/stars/sdf-labs/sdf?style=social&color=white)](https://github.com/sdf-labs/sdf/stargazers)  
+- **[SDF (Semantic Data Fabric)](https://github.com/sdf-labs/sdf)** [![GitHub_Stars](https://img.shields.io/github/stars/sdf-labs/sdf?style=social&color=white)](https://github.com/sdf-labs/sdf/stargazers)  
   Ultra-fast static SQL compiler, type checker, and column-level lineage engine for large-scale data transformation pipelines.
 
-- **[KNIME Analytics Platform](https://github.com/knime/knime-core)** [![GitHub stars](https://img.shields.io/github/stars/knime/knime-core?style=social&color=white)](https://github.com/knime/knime-core/stargazers)  
+- **[KNIME Analytics Platform](https://github.com/knime/knime-core)** [![GitHub_Stars](https://img.shields.io/github/stars/knime/knime-core?style=social&color=white)](https://github.com/knime/knime-core/stargazers)  
   Open-source visual workflow platform offering thousands of nodes for no-code data blending, statistical aggregation, and machine learning preparation.
 
-- **[Apache Hop](https://github.com/apache/hop)** [![GitHub stars](https://img.shields.io/github/stars/apache/hop?style=social&color=white)](https://github.com/apache/hop/stargazers)  
+- **[Apache Hop](https://github.com/apache/hop)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/hop?style=social&color=white)](https://github.com/apache/hop/stargazers)  
   Modern open-source visual data orchestration and engineering platform (forked from Pentaho Kettle) for building metadata-driven ETL transformations without code.
 
 > 🧱 **Recommended Open-Source Stack**: Combine **dbt Core** or **SQLMesh** (batch warehouse modeling) with **DuckDB / Polars** (fast local/serverless transforms), **Apache Flink** or **RisingWave** (real-time streaming aggregations), and **Vector** (log/event shaping) for a complete open-source transformation stack.
